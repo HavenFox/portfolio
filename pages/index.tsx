@@ -16,7 +16,7 @@ import WorkLb from "../components/worksPage/WorkLb"
 import BlogLb from "../components/blogPage/BlogLb"
 
 const profileData = {
-  name: "Kevin Esteves",
+  name: "Kelvin Esteves",
   bio: "AI & Full Stack Developer with 6+ years of experience.",
   ownersPhoto: {
     url: "/images/avatar.png",
@@ -32,7 +32,7 @@ const profileData = {
       url: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=800&q=80",
     },
   ],
-  cv: "/Kevin Esteves.pdf",
+  cv: "/Kelvin Esteves.pdf",
 }
 
 const exitClipPaths = [
@@ -54,10 +54,10 @@ const Home: NextPage = () => {
   return (
     <main className="relative flex items-center justify-center min-h-screen home">
       <Head>
-        <title>Kevin Esteves — Portfolio</title>
+        <title>Kelvin Esteves — Portfolio</title>
         <meta
           name="description"
-          content="AI & Full Stack Developer — Kevin Esteves"
+          content="AI & Full Stack Developer — Kelvin Esteves"
         />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="manifest" href="/site.webmanifest" />

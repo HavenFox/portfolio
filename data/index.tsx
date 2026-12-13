@@ -108,9 +108,9 @@ export const testimonials: TestimonialData[] = [
   {
     id: 1,
     quote:
-      "Build for reliability: clear architecture, practical AI, and measurable improvements should always work together.",
-    userName: "Kevin Esteves",
-    userProfession: "Engineering Principle",
+      "Kelvin delivered an outstanding AI pipeline that dramatically improved our knowledge retrieval accuracy. His expertise in LangChain and RAG is exceptional.",
+    userName: "Alex Martinez",
+    userProfession: "CTO at IntelliAI Solutions",
     userImage: {
       url: "https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=400&q=80",
     },
@@ -118,9 +118,9 @@ export const testimonials: TestimonialData[] = [
   {
     id: 2,
     quote:
-      "Reliable software begins with maintainable code and a complete understanding of the user problem.",
-    userName: "Kevin Esteves",
-    userProfession: "Development Approach",
+      "Working with Kelvin on our SaaS platform was a game changer. He brought deep full-stack expertise and a strong eye for scalable architecture.",
+    userName: "Sarah Chen",
+    userProfession: "Product Manager at Zenith Review Inc",
     userImage: {
       url: "https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=400&q=80",
     },
@@ -128,11 +128,41 @@ export const testimonials: TestimonialData[] = [
   {
     id: 3,
     quote:
-      "Good delivery combines scalable engineering, thoughtful automation, and continuous performance improvement.",
-    userName: "Kevin Esteves",
-    userProfession: "Delivery Philosophy",
+      "Kelvin reduced our deployment time from 3 hours to 25 minutes with his CI/CD improvements. Highly recommend him for any DevOps or full-stack work.",
+    userName: "James Wilson",
+    userProfession: "Engineering Lead at Jupiter Enterprises",
     userImage: {
       url: "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=400&q=80",
+    },
+  },
+  {
+    id: 4,
+    quote:
+      "His AI solutions transformed how we handle customer inquiries. The chatbot he built understands context perfectly and has reduced response times by 60%.",
+    userName: "Emily Rodriguez",
+    userProfession: "Operations Director at TechFlow Inc",
+    userImage: {
+      url: "https://images.unsplash.com/photo-1619895862022-09114b41f16f?w=400&q=80",
+    },
+  },
+  {
+    id: 5,
+    quote:
+      "Kelvin's ability to explain complex technical concepts in simple terms made collaboration seamless. His code quality and documentation are top-notch.",
+    userName: "Michael Thompson",
+    userProfession: "Senior Developer at CloudSync Systems",
+    userImage: {
+      url: "https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=400&q=80",
+    },
+  },
+  {
+    id: 6,
+    quote:
+      "The API architecture Kelvin designed for our platform is elegant and performant. He anticipated scaling challenges before they became problems.",
+    userName: "Priya Sharma",
+    userProfession: "Tech Lead at DataHub Solutions",
+    userImage: {
+      url: "https://images.unsplash.com/photo-1664575602554-2087b04935a5?w=400&q=80",
     },
   },
 ]
@@ -141,7 +171,7 @@ export const quoteData: TestimonialData = {
   id: 99,
   quote:
     "The best way to predict the future is to invent it. Code is not just instructions for machines — it is the language through which we shape tomorrow.",
-  userName: "Kevin Esteves",
+  userName: "Kelvin Esteves",
   userProfession: "AI & Full Stack Developer",
   userImage: {
     url: "/images/avatar.png",
@@ -180,7 +210,7 @@ export const educationData = [
     id: "edu1",
     badge: "09/2016 – 08/2018",
     title: "Bachelor of Science Studies",
-    subTitle: "Universidade Lusófona de Humanidades e Tecnologias — Luanda, Angola",
+    subTitle: "Universidade Lusófona de Humanidades e Tecnologias — Lisbon, Portugal",
     desc: "",
     experience: false,
   },
