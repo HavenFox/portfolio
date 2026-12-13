@@ -15,8 +15,8 @@ export default function AboutMe() {
       </article>
 
       <ul className="grid grid-cols-1 mt-6 location sm:grid-cols-2 gap-y-2">
-        <MyInfo field="address" value="Camama, Luanda, Angola" />
-        <MyInfo field="email" value="bdamiao297@gmail.com" />
+        <MyInfo field="address" value="Luanda, Angola" />
+        <MyInfo field="email" value="kevinesteves9@gmail.com" />
       </ul>
     </div>
   )

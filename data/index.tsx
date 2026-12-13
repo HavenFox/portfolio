@@ -40,13 +40,13 @@ export const socialMedia = [
     id: 1,
     Icon: AiFillLinkedin,
     label: "LinkedIn",
-    mediaUrl: "https://www.linkedin.com/in/damiao-bernardo849968453/",
+    mediaUrl: "https://www.linkedin.com/in/kevin-esteves-82777b114/",
   },
   {
     id: 2,
     Icon: AiOutlineMail,
     label: "Email",
-    mediaUrl: "mailto:bdamiao297@gmail.com",
+    mediaUrl: "mailto:kevinesteves9@gmail.com",
   },
 ]
 
@@ -108,9 +108,9 @@ export const testimonials: TestimonialData[] = [
   {
     id: 1,
     quote:
-      "Damiao delivered an outstanding AI pipeline that dramatically improved our knowledge retrieval accuracy. His expertise in LangChain and RAG is exceptional.",
-    userName: "Alex Martinez",
-    userProfession: "CTO at IntelliAI Solutions",
+      "Build for reliability: clear architecture, practical AI, and measurable improvements should always work together.",
+    userName: "Kevin Esteves",
+    userProfession: "Engineering Principle",
     userImage: {
       url: "https://images.unsplash.com/photo-1566492031773-4f4e44671857?w=400&q=80",
     },
@@ -118,9 +118,9 @@ export const testimonials: TestimonialData[] = [
   {
     id: 2,
     quote:
-      "Working with Damiao on our SaaS platform was a game changer. He brought deep full-stack expertise and a strong eye for scalable architecture.",
-    userName: "Sarah Chen",
-    userProfession: "Product Manager at Zenith Review Inc",
+      "Reliable software begins with maintainable code and a complete understanding of the user problem.",
+    userName: "Kevin Esteves",
+    userProfession: "Development Approach",
     userImage: {
       url: "https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=400&q=80",
     },
@@ -128,41 +128,11 @@ export const testimonials: TestimonialData[] = [
   {
     id: 3,
     quote:
-      "Damiao reduced our deployment time from 3 hours to 25 minutes with his CI/CD improvements. Highly recommend him for any DevOps or full-stack work.",
-    userName: "James Wilson",
-    userProfession: "Engineering Lead at Jupiter Enterprises",
+      "Good delivery combines scalable engineering, thoughtful automation, and continuous performance improvement.",
+    userName: "Kevin Esteves",
+    userProfession: "Delivery Philosophy",
     userImage: {
       url: "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=400&q=80",
-    },
-  },
-  {
-    id: 4,
-    quote:
-      "His AI solutions transformed how we handle customer inquiries. The chatbot he built understands context perfectly and has reduced response times by 60%.",
-    userName: "Emily Rodriguez",
-    userProfession: "Operations Director at TechFlow Inc",
-    userImage: {
-      url: "https://images.unsplash.com/photo-1619895862022-09114b41f16f?w=400&q=80",
-    },
-  },
-  {
-    id: 5,
-    quote:
-      "Damiao's ability to explain complex technical concepts in simple terms made collaboration seamless. His code quality and documentation are top-notch.",
-    userName: "Michael Thompson",
-    userProfession: "Senior Developer at CloudSync Systems",
-    userImage: {
-      url: "https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=400&q=80",
-    },
-  },
-  {
-    id: 6,
-    quote:
-      "The API architecture Damiao designed for our platform is elegant and performant. He anticipated scaling challenges before they became problems.",
-    userName: "Priya Sharma",
-    userProfession: "Tech Lead at DataHub Solutions",
-    userImage: {
-      url: "https://images.unsplash.com/photo-1664575602554-2087b04935a5?w=400&q=80",
     },
   },
 ]
@@ -171,7 +141,7 @@ export const quoteData: TestimonialData = {
   id: 99,
   quote:
     "The best way to predict the future is to invent it. Code is not just instructions for machines — it is the language through which we shape tomorrow.",
-  userName: "Damiao Bernardo",
+  userName: "Kevin Esteves",
   userProfession: "AI & Full Stack Developer",
   userImage: {
     url: "/images/avatar.png",
@@ -182,7 +152,7 @@ export const experienceData = [
   {
     id: "exp1",
     badge: "01/2025 – 09/2026",
-    title: "AI | Full-Stack Engineer",
+    title: "AI & Full-Stack Developer",
     subTitle: "Emergent — San Francisco, United States",
     desc: "Designed and deployed production AI applications using FastAPI, LangChain, OpenAI APIs, and vector databases. Built Retrieval-Augmented Generation (RAG) pipelines that improved response accuracy and reduced hallucinations for enterprise knowledge systems. Developed AI agents to automate multi-step business workflows, reducing manual effort and improving operational efficiency. Optimized cloud infrastructure and inference services, reducing API latency by 40% while lowering infrastructure costs. Collaborated with product managers and researchers to ship customer-facing AI features.",
     experience: true,
@@ -208,9 +178,17 @@ export const experienceData = [
 export const educationData = [
   {
     id: "edu1",
-    badge: "09/2016 – 08/2020",
-    title: "Bachelor of Science in Computer Science",
-    subTitle: "Universidade Lusíada de Angola — Luanda, Angola",
+    badge: "09/2016 – 08/2018",
+    title: "Bachelor of Science Studies",
+    subTitle: "Universidade Lusófona de Humanidades e Tecnologias — Luanda, Angola",
+    desc: "",
+    experience: false,
+  },
+  {
+    id: "edu2",
+    badge: "01/2016 – 12/2018",
+    title: "Higher Education Studies",
+    subTitle: "Damelin College — South Africa",
     desc: "",
     experience: false,
   },

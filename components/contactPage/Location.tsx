@@ -3,9 +3,9 @@ import { FaBriefcase } from "react-icons/fa"
 import { motion } from "framer-motion"
 
 const infoItems = [
-  { Icon: MdLocationOn, field: "Address",   value: "Camama, Luanda, Angola" },
-  { Icon: MdEmail,      field: "Email",     value: "bdamiao297@gmail.com" },
-  { Icon: MdPhone,      field: "Phone",     value: "Not provided" },
+  { Icon: MdLocationOn, field: "Address",   value: "Luanda, Angola" },
+  { Icon: MdEmail,      field: "Email",     value: "kevinesteves9@gmail.com" },
+  { Icon: MdPhone,      field: "Phone",     value: "+244 928 691 211" },
   { Icon: FaBriefcase,  field: "Open to work", value: "Available",  highlight: true },
 ]
 
@@ -58,7 +58,7 @@ export default function Location() {
               Let's <span className="text-white/90 underline underline-offset-4 decoration-white/40">Connect.</span>
             </h2>
             <p className="text-[1.4rem] text-white/75 leading-[1.75]">
-              Based in Camama, Luanda, Angola.<br />
+              Based in Luanda, Angola.<br />
               Open to remote &amp; on-site worldwide.
             </p>
           </motion.div>
