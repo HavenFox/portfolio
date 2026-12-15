@@ -1,11 +1,11 @@
-# Damiao Bernardo — Portfolio
+# Kelvin Esteves — Portfolio
 
 A modern, responsive developer portfolio built with Next.js and TypeScript. It showcases professional experience, technical skills, projects, blog articles, GitHub statistics, contact options, and a protected admin dashboard.
 
 ## Live Portfolio
 
 - **Website:** [Portfolio](https://havenfox.netlify.app/)
-- **LinkedIn:** [Damiao Bernardo](https://www.linkedin.com/in/kelvin-esteves-82777b114/)
+- **LinkedIn:** [Kelvin Esteves](https://www.linkedin.com/in/kelvin-esteves-82777b114/)
 
 ## Highlights
 
