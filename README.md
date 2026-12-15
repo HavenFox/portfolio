@@ -4,8 +4,8 @@ A modern, responsive developer portfolio built with Next.js and TypeScript. It s
 
 ## Live Portfolio
 
-- **Website:** [Portfolio](https://solatrixer-cv.vercel.app)
-- **LinkedIn:** [Damiao Bernardo](https://www.linkedin.com/in/damiao-bernardo849968453/)
+- **Website:** [Portfolio](https://havenfox.netlify.app/)
+- **LinkedIn:** [Damiao Bernardo](https://www.linkedin.com/in/kelvin-esteves-82777b114/)
 
 ## Highlights
 
@@ -121,17 +121,6 @@ styles/           Global and Tailwind styles
 types/            Shared TypeScript interfaces
 ```
 
-## Deployment
-
-The project can be deployed directly to [Vercel](https://vercel.com/):
-
-1. Import the repository into Vercel.
-2. Configure all environment variables from `.env.local`.
-3. Use the default Next.js build settings.
-4. Deploy the `main` branch or the branch of your choice.
-
-For Redis and EmailJS integration to work in production, the related environment variables must be configured in the hosting provider.
-
 ## Admin Dashboard
 
 The admin dashboard is accessible from the portfolio menu. Authentication is handled through `/api/admin/login`, while contact and booking messages are persisted through Upstash Redis in `/api/admin/messages`.
@@ -143,8 +132,8 @@ Use strong, unique admin credentials. The client-side authentication state is in
 **Damiao Bernardo**  
 AI & Full Stack Developer
 
-- Email: [bdamiao297@gmail.com](mailto:bdamiao297@gmail.com)
-- LinkedIn: [Damiao Bernardo](https://www.linkedin.com/in/damiao-bernardo849968453/)
+- Email: [kevinesteves@gmail.com](mailto:kevinesteves9@gmail.com)
+- LinkedIn: [Kelvin Esteves](https://www.linkedin.com/in/kelvin-esteves-82777b114/)
 
 ## License
 
